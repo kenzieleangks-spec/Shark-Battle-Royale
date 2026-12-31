@@ -1,0 +1,9 @@
+name: SharkBattleRoyale
+version: 1.0
+main: com.shark.battleroyale.SharkBattleRoyale
+api-version: '1.21.4'
+author: DeepSeek
+description: Plugin lobby Battle Royale Solo
+commands:
+  buildlobby:
+    description: Bangun struktur lobby
